@@ -1,0 +1,8 @@
+{
+  "name": "Remix Trading signal bot",
+  "description": "Binary options practice tool to pick a market and timeframe, test simple strategies on demo trades using pasted closing prices or simulation, and inspect UP, DOWN, or WAIT readings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
